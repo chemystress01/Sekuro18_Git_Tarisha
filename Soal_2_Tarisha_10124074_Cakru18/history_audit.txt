@@ -1,0 +1,12 @@
+    1  uname -sr && whoami
+    2  sudo apt update && sudo apt install build-essential -y
+    3  which g++ >
+    4  which g++ > compiler_trace.log && g++ --version | head -n 1 >> compiler_trace.log
+    5  mkdir -p ~/recovery_ops && cd ~/recovery_ops
+    6  head -n 1260 system_raw.txt | tail -n 11 > recovered_sector.txt
+    7  wget https://raw.githubusercontent.com/aryadiiptaa/YESS/refs/heads/main/system_raw.txt -O system_raw.txt
+    8  ls
+    9  head -n 1260 system_raw.txt | tail -n 11 > recovered_sector.txt
+   10  rm system_raw.txt
+   11  code .
+   12  history | tail -n 30 > history_audit.txt
