@@ -1,0 +1,6 @@
+*   224073b fix: konflik teratasi
+|\  
+| * 8bada07 feat: versi 1
+* | 5991eac feat: versi 2
+|/  
+* 0cf5113 inisiasi github
